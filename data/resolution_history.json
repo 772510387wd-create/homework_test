@@ -1,0 +1,134 @@
+﻿[
+  {
+    "case_id": "rh_001",
+    "service": "okta",
+    "intent": "okta_login",
+    "region": "us-central",
+    "symptom_cluster": "login_failed_after_password_reset",
+    "root_cause": "user_locked",
+    "outcome": "resolved_self_service",
+    "duration_min": 6,
+    "created_at": "2026-04-20T08:01:00Z"
+  },
+  {
+    "case_id": "rh_002",
+    "service": "okta",
+    "intent": "okta_login",
+    "region": "us-central",
+    "symptom_cluster": "login_failed_after_password_reset",
+    "root_cause": "user_locked",
+    "outcome": "resolved_self_service",
+    "duration_min": 8,
+    "created_at": "2026-04-20T08:13:00Z"
+  },
+  {
+    "case_id": "rh_003",
+    "service": "okta",
+    "intent": "okta_login",
+    "region": "us-east",
+    "symptom_cluster": "login_failed_after_password_reset",
+    "root_cause": "suspected_backend_issue",
+    "outcome": "escalated",
+    "duration_min": 24,
+    "created_at": "2026-04-20T06:11:00Z"
+  },
+  {
+    "case_id": "rh_004",
+    "service": "okta",
+    "intent": "okta_login",
+    "region": "us-east",
+    "symptom_cluster": "login_failed_after_password_reset",
+    "root_cause": "suspected_backend_issue",
+    "outcome": "escalated",
+    "duration_min": 28,
+    "created_at": "2026-04-20T06:35:00Z"
+  },
+  {
+    "case_id": "rh_005",
+    "service": "okta",
+    "intent": "okta_login",
+    "region": "us-east",
+    "symptom_cluster": "login_failed_after_password_reset",
+    "root_cause": "suspected_backend_issue",
+    "outcome": "escalated",
+    "duration_min": 31,
+    "created_at": "2026-04-20T07:01:00Z"
+  },
+  {
+    "case_id": "rh_006",
+    "service": "okta",
+    "intent": "okta_login",
+    "region": "us-east",
+    "symptom_cluster": "login_failed_after_password_reset",
+    "root_cause": "suspected_backend_issue",
+    "outcome": "escalated",
+    "duration_min": 27,
+    "created_at": "2026-04-20T07:20:00Z"
+  },
+  {
+    "case_id": "rh_007",
+    "service": "okta",
+    "intent": "okta_login",
+    "region": "us-east",
+    "symptom_cluster": "login_failed_after_password_reset",
+    "root_cause": "suspected_backend_issue",
+    "outcome": "escalated",
+    "duration_min": 35,
+    "created_at": "2026-04-20T07:47:00Z"
+  },
+  {
+    "case_id": "rh_008",
+    "service": "okta",
+    "intent": "okta_login",
+    "region": "us-east",
+    "symptom_cluster": "login_failed_after_password_reset",
+    "root_cause": "suspected_backend_issue",
+    "outcome": "resolved_self_service",
+    "duration_min": 11,
+    "created_at": "2026-04-20T08:14:00Z"
+  },
+  {
+    "case_id": "rh_009",
+    "service": "okta",
+    "intent": "okta_login",
+    "region": "us-east",
+    "symptom_cluster": "login_failed_after_password_reset",
+    "root_cause": "suspected_backend_issue",
+    "outcome": "resolved_self_service",
+    "duration_min": 9,
+    "created_at": "2026-04-20T08:33:00Z"
+  },
+  {
+    "case_id": "rh_010",
+    "service": "vpn",
+    "intent": "vpn_disconnect",
+    "region": "us-west",
+    "symptom_cluster": "frequent_disconnect",
+    "root_cause": "local_network",
+    "outcome": "resolved_self_service",
+    "duration_min": 7,
+    "created_at": "2026-04-20T03:01:00Z"
+  },
+  {
+    "case_id": "rh_011",
+    "service": "vpn",
+    "intent": "vpn_disconnect",
+    "region": "us-west",
+    "symptom_cluster": "frequent_disconnect",
+    "root_cause": "local_network",
+    "outcome": "resolved_self_service",
+    "duration_min": 8,
+    "created_at": "2026-04-20T03:18:00Z"
+  },
+  {
+    "case_id": "rh_012",
+    "service": "vpn",
+    "intent": "vpn_disconnect",
+    "region": "us-central",
+    "symptom_cluster": "regional_packet_loss",
+    "root_cause": "gateway_degraded",
+    "outcome": "escalated",
+    "duration_min": 22,
+    "created_at": "2026-04-20T02:05:00Z"
+  }
+]

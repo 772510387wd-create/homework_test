@@ -1,0 +1,127 @@
+﻿[
+  {
+    "id": "R-OKTA-001",
+    "intent": "okta_login",
+    "order": 10,
+    "action": "escalate",
+    "reason": "okta_regional_degraded",
+    "playbook_id": null,
+    "when": {
+      "regional_status_not": "operational"
+    }
+  },
+  {
+    "id": "R-OKTA-002",
+    "intent": "okta_login",
+    "order": 20,
+    "action": "escalate",
+    "reason": "urgent_locked_account",
+    "playbook_id": null,
+    "when": {
+      "account_locked": true,
+      "tried_reset": true,
+      "urgency_minutes_lte": 45
+    }
+  },
+  {
+    "id": "R-OKTA-003",
+    "intent": "okta_login",
+    "order": 30,
+    "action": "escalate",
+    "reason": "profile_data_incomplete",
+    "playbook_id": null,
+    "when": {
+      "profile_missing_any": [
+        "mfa_enrolled",
+        "account_locked"
+      ]
+    }
+  },
+  {
+    "id": "R-OKTA-004",
+    "intent": "okta_login",
+    "order": 40,
+    "action": "escalate",
+    "reason": "okta_observability_conflict",
+    "playbook_id": null,
+    "when": {
+      "regional_status": "operational",
+      "resolution_case_count_gte": 5,
+      "resolution_unresolved_rate_gte": 0.6
+    }
+  },
+  {
+    "id": "R-OKTA-005",
+    "intent": "okta_login",
+    "order": 50,
+    "action": "resolve",
+    "reason": "locked_self_service",
+    "playbook_id": "okta_unlock_self_service",
+    "when": {
+      "account_locked": true
+    }
+  },
+  {
+    "id": "R-OKTA-006",
+    "intent": "okta_login",
+    "order": 60,
+    "action": "resolve",
+    "reason": "mfa_not_enrolled",
+    "playbook_id": "okta_mfa_rebind",
+    "when": {
+      "mfa_enrolled": false
+    }
+  },
+  {
+    "id": "R-OKTA-999",
+    "intent": "okta_login",
+    "order": 99,
+    "action": "resolve",
+    "reason": "default_recovery",
+    "playbook_id": "okta_login_recovery",
+    "when": {
+      "default": true
+    }
+  },
+  {
+    "id": "R-VPN-001",
+    "intent": "vpn_disconnect",
+    "order": 10,
+    "action": "escalate",
+    "reason": "vpn_regional_or_group_incident",
+    "playbook_id": null,
+    "when": {
+      "any_of": [
+        {
+          "regional_status_not": "operational"
+        },
+        {
+          "mentions_colleagues": true,
+          "affected_users_gte": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "R-VPN-002",
+    "intent": "vpn_disconnect",
+    "order": 20,
+    "action": "resolve",
+    "reason": "vpn_stability_fix",
+    "playbook_id": "vpn_stability_playbook",
+    "when": {
+      "disconnect_events_gte": 3
+    }
+  },
+  {
+    "id": "R-VPN-999",
+    "intent": "vpn_disconnect",
+    "order": 99,
+    "action": "resolve",
+    "reason": "vpn_basic_reconnect",
+    "playbook_id": "vpn_basic_reconnect",
+    "when": {
+      "default": true
+    }
+  }
+]

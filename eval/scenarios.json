@@ -1,0 +1,50 @@
+﻿[
+  {
+    "id": "S1_okta_urgent_locked",
+    "user_id": "u_001",
+    "messages": [
+      "我无法登录Okta。我已经尝试重置密码，但还是不行。我30分钟后有个客户会议，急需访问权限。"
+    ],
+    "expected_status": "escalated"
+  },
+  {
+    "id": "S2_okta_mfa_not_enrolled",
+    "user_id": "u_003",
+    "messages": [
+      "我登录Okta总是失败，提示要验证器。我换手机后就没法登录了。"
+    ],
+    "expected_status": "resolved"
+  },
+  {
+    "id": "S3_okta_conflict_signal",
+    "user_id": "u_004",
+    "messages": [
+      "今天开始我无法登录Okta，重置密码后还是失败。"
+    ],
+    "expected_status": "escalated"
+  },
+  {
+    "id": "S4_okta_profile_incomplete",
+    "user_id": "u_005",
+    "messages": [
+      "我登录Okta失败了，页面提示无法验证身份。"
+    ],
+    "expected_status": "escalated"
+  },
+  {
+    "id": "S5_okta_need_clarification",
+    "user_id": "u_001",
+    "messages": [
+      "我登录不上了，帮我看下。"
+    ],
+    "expected_status": "ongoing"
+  },
+  {
+    "id": "S6_out_of_scope_vpn",
+    "user_id": "u_002",
+    "messages": [
+      "我的VPN每隔10分钟就断开一次。"
+    ],
+    "expected_status": "ongoing"
+  }
+]

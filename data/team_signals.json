@@ -1,0 +1,38 @@
+﻿[
+  {
+    "team": "sales",
+    "service": "okta",
+    "affected_users": 1,
+    "window": "2h"
+  },
+  {
+    "team": "sales",
+    "service": "vpn",
+    "affected_users": 4,
+    "window": "2h"
+  },
+  {
+    "team": "data-platform",
+    "service": "vpn",
+    "affected_users": 0,
+    "window": "2h"
+  },
+  {
+    "team": "remote-support",
+    "service": "okta",
+    "affected_users": 1,
+    "window": "2h"
+  },
+  {
+    "team": "finance",
+    "service": "okta",
+    "affected_users": 2,
+    "window": "2h"
+  },
+  {
+    "team": "hr",
+    "service": "okta",
+    "affected_users": 1,
+    "window": "2h"
+  }
+]

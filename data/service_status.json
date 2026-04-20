@@ -1,0 +1,32 @@
+﻿{
+  "okta": {
+    "global": "operational",
+    "incident_id": null,
+    "regions": {
+      "us-central": "operational",
+      "us-west": "degraded",
+      "cn-north": "operational",
+      "us-east": "operational"
+    }
+  },
+  "vpn": {
+    "global": "operational",
+    "incident_id": "INC-2026-0419-77",
+    "regions": {
+      "us-central": "degraded",
+      "us-west": "operational",
+      "cn-north": "operational",
+      "us-east": "operational"
+    }
+  },
+  "salesforce": {
+    "global": "operational",
+    "incident_id": null,
+    "regions": {
+      "us-central": "operational",
+      "us-west": "operational",
+      "cn-north": "operational",
+      "us-east": "operational"
+    }
+  }
+}

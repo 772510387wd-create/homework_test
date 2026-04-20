@@ -1,0 +1,61 @@
+﻿[
+  {
+    "id": "okta_unlock_self_service",
+    "title": "Okta 账号锁定自助恢复",
+    "tags": ["okta_login"],
+    "when_to_use": "用户账号被锁定但无紧急业务时",
+    "steps": [
+      "访问 https://company.okta.com 并点击 Need help signing in",
+      "选择 Unlock account，输入公司邮箱，完成邮箱验证码",
+      "重置密码时不要复用最近 5 次密码",
+      "重新登录后到 Security Settings 检查 MFA 设备是否正常"
+    ]
+  },
+  {
+    "id": "okta_mfa_rebind",
+    "title": "Okta MFA 重新绑定",
+    "tags": ["okta_login"],
+    "when_to_use": "用户换手机或 MFA 丢失",
+    "steps": [
+      "打开身份恢复页面并选择 Verify with backup method",
+      "使用备份邮箱验证码进入账户安全页",
+      "删除旧设备并重新绑定 Okta Verify",
+      "完成一次测试登录确认 MFA 生效"
+    ]
+  },
+  {
+    "id": "okta_login_recovery",
+    "title": "Okta 标准登录恢复",
+    "tags": ["okta_login"],
+    "when_to_use": "账号未锁定且服务状态正常",
+    "steps": [
+      "确认用户名为企业邮箱完整地址",
+      "清理浏览器缓存或使用无痕窗口重试",
+      "重置密码后等待 2 分钟再登录",
+      "若仍失败，记录报错码并升级人工"
+    ]
+  },
+  {
+    "id": "vpn_stability_playbook",
+    "title": "VPN 频繁断线稳定性修复",
+    "tags": ["vpn_disconnect"],
+    "when_to_use": "单用户反复断线",
+    "steps": [
+      "切换到有线网络或 5GHz Wi-Fi，避免热点",
+      "在 VPN 客户端关闭省电模式并启用 keep-alive",
+      "将 DNS 调整为公司推荐配置后重连",
+      "运行 5 分钟连通性测试并反馈丢包率"
+    ]
+  },
+  {
+    "id": "vpn_basic_reconnect",
+    "title": "VPN 基础重连",
+    "tags": ["vpn_disconnect"],
+    "when_to_use": "偶发断线",
+    "steps": [
+      "退出并重启 VPN 客户端",
+      "确认本机系统时间已自动同步",
+      "重新连接并测试内部系统访问"
+    ]
+  }
+]

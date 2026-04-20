@@ -1,0 +1,62 @@
+﻿[
+  {
+    "id": "u_001",
+    "name": "Alex Chen",
+    "email": "alex.chen@company.com",
+    "region": "us-central",
+    "office": "Chicago",
+    "team": "sales",
+    "role": "account_executive",
+    "account_locked": true,
+    "mfa_enrolled": true,
+    "manager": "m_101"
+  },
+  {
+    "id": "u_002",
+    "name": "Mia Wong",
+    "email": "mia.wong@company.com",
+    "region": "us-west",
+    "office": "San Francisco",
+    "team": "data-platform",
+    "role": "data_engineer",
+    "account_locked": false,
+    "mfa_enrolled": true,
+    "manager": "m_205"
+  },
+  {
+    "id": "u_003",
+    "name": "Bo Li",
+    "email": "bo.li@company.com",
+    "region": "cn-north",
+    "office": "Remote",
+    "team": "remote-support",
+    "role": "support_ops",
+    "account_locked": false,
+    "mfa_enrolled": false,
+    "manager": "m_330"
+  },
+  {
+    "id": "u_004",
+    "name": "Nora Patel",
+    "email": "nora.patel@company.com",
+    "region": "us-east",
+    "office": "New York",
+    "team": "finance",
+    "role": "financial_analyst",
+    "account_locked": false,
+    "mfa_enrolled": true,
+    "manager": "m_410"
+  },
+  {
+    "id": "u_005",
+    "name": "Iris Zhao",
+    "email": "iris.zhao@company.com",
+    "region": "us-east",
+    "office": "Boston",
+    "team": "hr",
+    "role": "hr_partner",
+    "account_locked": null,
+    "mfa_enrolled": null,
+    "manager": "m_520"
+  }
+]
